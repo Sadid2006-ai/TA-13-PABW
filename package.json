@@ -1,0 +1,39 @@
+{
+  "name": "kolaborasa_nest_707012500068",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "babel-node src/main.js",
+    "dev": "nodemon --watch src --exec babel-node src/main.js",
+    "seed:admin": "babel-node src/seed-admin.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/config": "^12.1.1",
+    "@nestjs/core": "^12.6.3",
+    "@nestjs/jwt": "^12.0.5",
+    "@nestjs/platform-express": "^12.6.3",
+    "@nestjs/typeorm": "^12.0.3",
+    "bcryptjs": "^3.0.3",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.15.1",
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.26.6",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "typeorm": "^1.1.4"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.7",
+    "@babel/node": "^8.1.5",
+    "@babel/plugin-proposal-decorators": "^8.1.7",
+    "@babel/plugin-transform-class-properties": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
+    "nodemon": "^3.1.10"
+  }
+}
